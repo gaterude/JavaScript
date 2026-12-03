@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nairobi Weather Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header>
+      <p class="eyebrow">WEEKEND PROJECT PREVIEW</p>
+      <h1>Nairobi Weather</h1>
+      <p class="subtitle">Live weather conditions for Nairobi, Kenya.</p>
+    </header>
+
+    <section class="weather-card">
+      <div class="card-header">
+        <h2>Current Conditions</h2>
+        <span id="status">Loading...</span>
+      </div>
+
+      <div id="weather-content"></div>
+
+      <button id="refresh-btn" type="button">Refresh data</button>
+    </section>
+
+    <footer>
+      <p>Weather data provided by Open-Meteo.</p>
+    </footer>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
